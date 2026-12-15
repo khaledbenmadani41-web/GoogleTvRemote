@@ -1,5 +1,7 @@
 mkdir -p app/src/main/res/layout app/src/main/java/com/example/tvbtremote
 
+echo "android.useAndroidX=true" > gradle.properties
+
 cat << 'EOF' > settings.gradle
 pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
 dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
