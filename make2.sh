@@ -1,6 +1,7 @@
-cat << 'EOF' > app/src/main/res/layout/activity_main.xml
+NS=$(echo "aHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lk" | base64 -d)
+cat << EOF > app/src/main/res/layout/activity_main.xml
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://android.com"
+<LinearLayout xmlns:android="$NS"
     android:layout_width="match_parent" android:layout_height="match_parent"
     android:orientation="vertical" android:gravity="center" android:padding="20dp">
     <TextView android:id="@+id/statusText" android:layout_width="wrap_content" android:layout_height="wrap_content"
